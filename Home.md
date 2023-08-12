@@ -1,2 +1,2 @@
 Welcome to the info3dm-G1 wiki!
-* [開発での datasetsフォルダの利用方法](https://github.com/kosuke215135/info3dm-G1/wiki/%E9%96%8B%E7%99%BA%E3%81%A7%E3%81%AE-datasets%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E3%81%AE%E5%88%A9%E7%94%A8%E6%96%B9%E6%B3%95)
+* [開発での datasetsフォルダの利用方法](https://github.com/kosuke215135/info3dm-G1/wiki/%E9%96%8B%E7%99%BA%E3%81%A7%E3%81%AEdatasets%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E3%81%AE%E5%88%A9%E7%94%A8%E6%96%B9%E6%B3%95)
